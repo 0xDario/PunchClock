@@ -2,6 +2,14 @@
 
 Each GitHub release takes its notes from its section below. Before tagging a release, add a `## vX.Y.Z - YYYY-MM-DD` section for it, using the same headings (Features Added, Bugs Fixed). The release build stops if the section is missing. v1.x is the legacy WinForms app; its notes are on the [Releases](https://github.com/0xDario/PunchClock/releases) page.
 
+## v2.1.1 - 2026-12-10
+
+A security update with no other changes. PunchClock ships with its own copy of .NET, so Windows Update cannot patch it; this release brings that copy up to .NET 10.0.16 (December 8, 2026). The database is the same as in 2.1.0, so 2.1.1 installs over it and keeps all data.
+
+Bugs Fixed:
+- Built on .NET 10.0.16, which fixes CVE-2026-133293 (remote code execution in socket send handling), CVE-2026-133285 (a crafted ZIP file can stop the import tool) and CVE-2026-128145 (crafted JSON can use excessive CPU)
+- The build now requires .NET SDK 10.0.116 or later, so a release can no longer be built on an unpatched .NET
+
 ## v2.1.0 - 2026-11-04
 
 The old hours report is back: every shift on paper, with each employee's total, so times can be checked line by line before pay is worked out. The database is the same as in 2.0.3, so 2.1.0 installs over it and keeps all data.
