@@ -372,3 +372,9 @@ legacy-export-*/
 legacy-export-*.zip
 migration/legacy-export/jackcess/lib/
 __pycache__/
+
+# Owner key (admin recovery): the private key file never belongs in the repository,
+# whatever it is named or wherever a copy or backup of it is put.
+*.key
+*.key.*
+punchclock-owner*
